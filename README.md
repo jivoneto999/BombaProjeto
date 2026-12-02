@@ -13,6 +13,13 @@ O projeto utiliza um ESP32, um sensor ultrassônico HC-SR04, LEDs indicadores, u
 Na bancada, o módulo relé representa o acionamento de uma bomba de abastecimento. Uma interface supervisória web, mantida em um repositório separado, recebe a telemetria do ESP32 pela porta USB e apresenta uma representação animada do sistema.
 
 > **Escopo deste repositório:** hardware, montagem eletrônica, firmware embarcado e experimentos de tempo real. A bomba hidráulica é simulada pelo acionamento do relé; não foi ensaiada uma bomba real conectada à rede elétrica.
+ 
+## Conceito no Wokwi
+
+Conceito do projeto montado no Wokwi
+
+https://wokwi.com/projects/481261069067282433
+
 
 ## Sumário
 
